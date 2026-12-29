@@ -611,7 +611,7 @@ function update(dt) {
   if (!dragging) {
     if (L !== R && (L || R)) {
       steerHold += dt;
-      const rate = 100 + Math.min(1, steerHold / 0.8) * 240;   // °/s, wird bei längerem Halten schneller
+      const rate = 125 + Math.min(1, steerHold / 0.8) * 300;   // °/s, wird bei längerem Halten schneller
       st.sw += (R ? 1 : -1) * rate * dt;
     } else {
       steerHold = 0;
